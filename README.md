@@ -52,6 +52,9 @@ src/
 
 ***Setup Instructions***
 
+Setup
+Copy .env.example to .env and set VITE_TMDB_API_KEY to your TMDB key.
+
 Prerequisites
 Node.js (v16 or higher)
 npm (v8 or higher)
@@ -99,7 +102,7 @@ npm run build
 ***API Integration***
 This project uses The Movie Database (TMDB) API:
 
-API Key: c45a857c193f6302f2b5061c3b85e743
+API Key: YOUR_TMDB_API_KEY (stored in .env as VITE_TMDB_API_KEY)
 Image Base URL: https://image.tmdb.org/t/p/w500
 Endpoints:
 /movie/popular - Popular movies
@@ -110,6 +113,6 @@ Endpoints:
 /movie/{id}/credits - Movie cast
 /person/{id} - Actor details
 
-https://api.themoviedb.org/3/movie/popular?api_key=c45a857c193f6302f2b5061c3b85e743&language=en-US&page=1
+https://api.themoviedb.org/3/movie/popular?api_key=YOUR_TMDB_API_KEY&language=en-US&page=1
 
 ***HAPPY HACKING***

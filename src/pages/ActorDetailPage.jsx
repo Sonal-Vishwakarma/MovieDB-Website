@@ -5,7 +5,7 @@ import axios from 'axios';
 const ActorDetailPage = () => {
   const { id } = useParams();
   const [actor, setActor] = useState(null);
-  const apiKey = 'c45a857c193f6302f2b5061c3b85e743';
+  const apiKey = import.meta.env.VITE_TMDB_API_KEY;
   const baseImageUrl = 'https://image.tmdb.org/t/p/w500';
 
   useEffect(() => {
